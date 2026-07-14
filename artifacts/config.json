@@ -1,0 +1,29 @@
+{
+  "model_type": "Character-level Bi-LSTM",
+  "vocab_size": 255,
+  "embed_dim": 64,
+  "hidden_dim": 128,
+  "num_layers": 1,
+  "dropout": 0.3,
+  "max_len": 200,
+  "batch_size": 128,
+  "optimizer": "Adam (lr=1e-3, weight_decay=1e-5)",
+  "loss": "BCEWithLogitsLoss with pos_weight",
+  "pos_weight": 3.4371196754563895,
+  "train_size": 35000,
+  "val_size": 7500,
+  "test_size": 7500,
+  "class_distribution_test": {
+    "legitimate": 5810,
+    "phishing": 1690
+  },
+  "test_metrics": {
+    "loss": 0.24558775929609936,
+    "accuracy": 0.9541333333333334,
+    "precision": 0.8885681293302541,
+    "recall": 0.9106508875739645,
+    "f1": 0.8994739918176505,
+    "roc_auc": 0.9861694283473708
+  },
+  "best_val_loss": 0.2286958550373713
+}
